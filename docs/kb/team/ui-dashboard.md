@@ -2,12 +2,12 @@
 Only the agent for this area edits THIS file. Read the other three with `python tools/kb.py show`.
 
 <!-- STATUS-START -->
-STATUS: not started
-PHASE: scaffold the app against docs/sample_scores_2026.csv (DUMMY data)
-LAST_UPDATED: 2026-11-07T20:50Z
-BLOCKED_ON: none
-NEXT: Build landing chart page and fix-first list from the sample schema
-ASKS: model-ranking: tell me when real results/*.json exist; triage-playbook-gemini: playbook file location and format
+STATUS: on track
+PHASE: site made static (branch downsize, local only) and deployed on Vercel; pancakess.work DNS change pending
+LAST_UPDATED: 2026-12-26T04:14Z
+BLOCKED_ON: human: DNS records at Porkbun
+NEXT: verify pancakess.work after the DNS change
+ASKS: none
 <!-- STATUS-END -->
 
 ## 1. Mission and owned paths
@@ -43,4 +43,5 @@ Owned paths (edit only these; shared files change via small PRs): `web/`
 - (none yet)
 
 ## 7. Changelog (append-only, newest first; format: YYYY-MM-DDTHH:MMZ | what changed | files | DECISION/ASK tag if any)
+- 2026-12-26T04:20Z | live site no longer uses a server or paid API: exported data plus in-browser upload scoring; Judge Q&A disabled; similar CVEs unavailable | scripts/export_static.py, dashboard/src/lib/staticApi.ts, docs/DEPLOYMENT.md (branch downsize) | DECISION
 - 2026-11-07T20:50Z | file created with initial plan | docs/kb/team/ui-dashboard.md |
